@@ -13,3 +13,5 @@ This repository will contain my beginner Java projects as I improve my programmi
 
 ## My Goal
 To become a better programmer, one project at a time.
+
+Currently learning Git branches and version control.
