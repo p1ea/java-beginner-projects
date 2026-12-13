@@ -1,4 +1,4 @@
-public class ImplitCasting {
+public class ImplicitCasting {
     public static void main(String[] args) {
         
         int number = 100;
