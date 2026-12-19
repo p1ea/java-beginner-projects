@@ -21,3 +21,5 @@ I'm currently learning programming and exploring software development.
 
 ## Current Focus
 Learning GitHub, Git, and version control.
+
+I'm practising GitHub Desktop and learning how to push commits!
