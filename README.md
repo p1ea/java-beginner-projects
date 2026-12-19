@@ -1,17 +1,23 @@
-# java-beginner-projects
-
-Hello! Welcome to my GitHub repository.
-
-I'm currently learning programming and exploring Software Engineering and Cybersecurity.
+# Java Beginner Projects
 
 ## About Me
-- Learning Java
-- Learning Python
+I'm currently learning programming and exploring software development.
+
+## Programming Languages
+- Java
+- Python
+
+## Current Learning Goals
+1. Understand Java fundamentals.
+2. Learn Object-Oriented Programming (OOP).
+3. Practise problem-solving.
+4. Build my first Java application.
 
 ## Projects
-This repository will contain my beginner Java projects as I improve my programming skills.
+| Project | Language | Status |
+|---|---|---|
+| Implicit Casting | Java | Completed |
+| Simple Calculator | Java | Planned |
 
-## My Goal
-To become a better programmer, one project at a time.
-
-Currently learning Git branches and version control.
+## Current Focus
+Learning GitHub, Git, and version control.
