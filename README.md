@@ -23,3 +23,5 @@ I'm currently learning programming and exploring software development.
 Learning GitHub, Git, and version control.
 
 I'm practising GitHub Desktop and learning how to push commits!
+
+I'm now learning how to pull changes from GitHub!
